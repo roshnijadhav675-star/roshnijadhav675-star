@@ -30,7 +30,7 @@ More projects coming soon: SQL analysis, EDA and machine learning.
 - [x] Python
 - [x] NumPy, Pandas, Matplotlib
 - [x] Git and GitHub
-- [ ] SQL (in progress)
+- [+] SQL (in progress)
 - [ ] Statistics and math
 - [ ] EDA and feature engineering
 - [ ] Machine learning
