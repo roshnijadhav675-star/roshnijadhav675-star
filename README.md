@@ -13,7 +13,7 @@ B.Tech (2nd year) at **Maharashtra Institute of Technology, Chhatrapati Sambhaji
 
 ## 🛠️ Skills
 **Languages:** Python, SQL (learning),LLM
-**Libraries:** NumPy, Pandas, Matplotlib
+**Libraries:** NumPy, Pandas, Matplotlib,seaborn
 **Tools:** Git, GitHub, Jupyter Notebook,vs code,my sql
 **EXTRA:** AI agents i use such as claud,gemini,perplexity etc
 **Learning next:** Scikit-learn, Machine Learning, Deep Learning, PyTorch, Docker, FastAPI
@@ -30,7 +30,7 @@ More projects coming soon: SQL analysis, EDA and machine learning.
 - [x] Python
 - [x] NumPy, Pandas, Matplotlib
 - [x] Git and GitHub
-- [+] SQL (in progress)
+- [+] SQL 
 - [ ] Statistics and math
 - [ ] EDA and feature engineering
 - [ ] Machine learning
@@ -41,3 +41,4 @@ More projects coming soon: SQL analysis, EDA and machine learning.
 - GitHub: [roshnijadhav675-star](https://github.com/roshnijadhav675-star)
 - LinkedIn: [Roshni Jadhav](https://www.linkedin.com/in/roshni-jadhav-458352402)
 - Email: roshnijadhav675@gmail.com
+  
