@@ -7,13 +7,12 @@ I'm learning and building projects with Python, data science and machine learnin
 B.Tech (2nd year) at **Maharashtra Institute of Technology, Chhatrapati Sambhajinagar**
 
 ## 🔭 What I'm working on
-- Learning **SQL** (currently)
 - Practicing **DSA**, one problem every day
 - Next: statistics, EDA and machine learning
 
 ## 🛠️ Skills
 **Languages:** Python, SQL (learning),LLM
-**Libraries:** NumPy, Pandas, Matplotlib,seaborn
+**Libraries:** NumPy, Pandas, Matplotlib,seaborn,sql
 **Tools:** Git, GitHub, Jupyter Notebook,vs code,my sql
 **EXTRA:** AI agents i use such as claud,gemini,perplexity etc
 **Learning next:** Scikit-learn, Machine Learning, Deep Learning, PyTorch, Docker, FastAPI
