@@ -40,4 +40,5 @@ More projects coming soon: SQL analysis, EDA and machine learning.
 - GitHub: [roshnijadhav675-star](https://github.com/roshnijadhav675-star)
 - LinkedIn: [Roshni Jadhav](https://www.linkedin.com/in/roshni-jadhav-458352402)
 - Email: roshnijadhav675@gmail.com
+- phone 9022068462
   
