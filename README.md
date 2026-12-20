@@ -1,7 +1,7 @@
 # Hi, I'm Roshni Rupali Balasaheb Jadhav 👋
 
 Aspiring **AI / Data Scientist and ML Engineer** from Chhatrapati Sambhajinagar, Maharashtra, India.
-I'm learning and building projects with Python, data science and machine learning.
+I'm learning and building projects with Python, data science.
 
 ## 🎓 Education
 B.Tech (2nd year) at **Maharashtra Institute of Technology, Chhatrapati Sambhajinagar**
