@@ -1,13 +1,13 @@
 # Hi, I'm Roshni Rupali Balasaheb Jadhav 👋
 
-Aspiring **AI / Data Scientist and ML Engineer** from Chhatrapati Sambhajinagar, Maharashtra, India.
-I'm learning and building projects with Python, data science.
+Aspiring **AI / Data Scientist** from Chhatrapati Sambhajinagar, Maharashtra, India.
+I'm learning and building projects with Python, data science,mysql.
 
 ## 🎓 Education
 B.Tech (2nd year) at **Maharashtra Institute of Technology, Chhatrapati Sambhajinagar**
 
 ## 🔭 What I'm working on
-- Practicing **DSA**, one problem every day
+- Practicing **DSA**, one problem every day,mysql
 - Next: statistics, EDA and machine learning
 
 ## 🛠️ Skills
@@ -16,14 +16,6 @@ B.Tech (2nd year) at **Maharashtra Institute of Technology, Chhatrapati Sambhaji
 **Tools:** Git, GitHub, Jupyter Notebook,vs code,my sql
 **EXTRA:** AI agents i use such as claud,gemini,perplexity etc
 **Learning next:** Scikit-learn, Machine Learning, Deep Learning, PyTorch, Docker, FastAPI
-
-## 📂 Projects
-| Project | What it does | Tech |
-| --- | --- | --- |
-| [Calculator](https://github.com/roshnijadhav675-star/calculator) | A simple calculator built in Python | Python |
-| [Student Placement Data Analysis](https://github.com/roshnijadhav675-star/student-placement-data) | Analysis of student placement data | Python, NumPy, Pandas |
-
-More projects coming soon: SQL analysis, EDA and machine learning.
 
 ## 📈 My learning roadmap
 - [x] Python
