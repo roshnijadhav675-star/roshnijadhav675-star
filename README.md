@@ -8,7 +8,7 @@ B.Tech (2nd year) at **Maharashtra Institute of Technology, Chhatrapati Sambhaji
 
 ## 🔭 What I'm working on
 - Practicing **DSA**, one problem every day,mysql
-- Next: statistics, EDA and machine learning
+- Next: statistics, EDA ,deep learning and machine learning
 
 ## 🛠️ Skills
 **Languages:** Python, SQL (learning),LLM
