@@ -12,9 +12,13 @@ B.Tech (2nd year) at **Maharashtra Institute of Technology, Chhatrapati Sambhaji
 
 ## 🛠️ Skills
 **Languages:** Python, SQL (learning),LLM
+
 **Libraries:** NumPy, Pandas, Matplotlib,seaborn,sql
+
 **Tools:** Git, GitHub, Jupyter Notebook,vs code,my sql
+
 **EXTRA:** AI agents i use such as claud,gemini,perplexity etc
+
 **Learning next:** Scikit-learn, Machine Learning, Deep Learning, PyTorch, Docker, FastAPI
 
 ## 📈 My learning roadmap
