@@ -6,9 +6,6 @@ I'm learning and building projects with Python, data science,mysql.
 ## 🎓 Education
 B.Tech (2nd year) at **Maharashtra Institute of Technology, Chhatrapati Sambhajinagar**
 
-## 🔭 What I'm working on
-- Practicing **DSA**, one problem every day,mysql
-- Next: statistics, EDA ,deep learning and machine learning
 
 ## 🛠️ Skills
 **Languages:** Python, SQL (learning),LLM
