@@ -14,7 +14,7 @@ B.Tech (2nd year) at **Maharashtra Institute of Technology, Chhatrapati Sambhaji
 
 **Tools:** Git, GitHub, Jupyter Notebook,vs code,my sql
 
-**EXTRA:** AI agents i use such as claud,gemini,perplexity,canva etc
+**AI TOOLS :** AI agents i use such as claud,gemini,perplexity,canva etc
 
 **Learning next:** Scikit-learn, Machine Learning, Deep Learning, PyTorch, Docker, FastAPI
 
