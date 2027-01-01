@@ -1,4 +1,4 @@
-# Hi, I'm Roshni Rupali Balasaheb Jadhav 👋
+# Hi, I'm Roshni Rupali Balasaheb Jadhav 
 
 Aspiring **AI / Data Scientist** from Chhatrapati Sambhajinagar, Maharashtra, India.
 I'm learning and building projects with Python, data science,mysql.
